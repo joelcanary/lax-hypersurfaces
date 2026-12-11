@@ -58,7 +58,7 @@ The pins are in `manifest.yaml`; the archive's build of this commit
 
 ## Related
 
-- The five records and their live counts: https://kodamaseclabs.com/publications
+- The six records and their live counts: https://kodamaseclabs.com/publications
 - Preprint: *The Noether–Lefschetz window of surfaces in P^3 is the sequence A005581*, doi:10.5281/zenodo.21535860.
 - The window recomputed live in exact integers: https://kodamaseclabs.com/publications
 
